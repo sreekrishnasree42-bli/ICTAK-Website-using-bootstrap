@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-image: url("../images/websiteimg1.webp")!important;
+    background-size: cover;
+}
+
+#logo {
+    margin-left: 10%;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+.nav-item a{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-decoration: none;
+    color:white;
+    border:1px solid white;
+    padding:10px;
+    margin:10px;
+}
+.collapse >ul>li>a:hover{
+    background-color: teal;
+    color: black !important;
+}
+.content{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-top:150px;
+}
+.my_login{
+    border:1px solid red;
+    margin-top: 60px;
+    background-color:beige;
+    height:25em;
+    padding:30px;
+    margin-right:20px;
+}
+.my_login h2 {
+    text-align: center;
+}
+#log_b{
+    width: 100%;
+}
+
+.card-body{
+    background-color: gainsboro;
+}
+/* Footer */
+footer {
+    background-color: black;
+    height: 2.5em;
+   
+}
